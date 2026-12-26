@@ -31,6 +31,25 @@ seo:
     font-size: 16px !important;
   }
 }
+@media screen and (min-width: 1024px) {
+  #galerie-spalten {
+    align-items: stretch !important;
+  }
+
+  #galerie-spalten > div,
+  #galerie-spalten > div > a,
+  #galerie-spalten > div > a > .relative {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  #galerie-spalten > div > a > p:last-child,
+  #galerie-spalten .relative > p:last-child {
+    margin-top: auto !important;
+    padding-top: 20px;
+  }
+}
 </style>
 <section class="grid-middle capped-width sm-padded" id="galerie-spalten">
     <div class="col-6_sm-12 padded text-lila">
