@@ -14,8 +14,8 @@ seo:
     hide-from-google: true
 produkte:
     - kalender: true
-      title: Wandkalender «Momente der 4000er»
-      image: /images/produkte/wandkalender/4000er-2026/Wandkalender-4000er-Deckblatt-und-April.jpg
+      title: 'Wandkalender<br class="desktop-break"> «Momente der 4000er»'
+      image: /images/produkte/w=andkalender/4000er-2026/Wandkalender-4000er-Deckblatt-und-April.jpg
       images:
           - image: /images/produkte/wandkalender/4000er-2026/Wandkalender-4000er-Januar.jpg
           - image: /images/produkte/wandkalender/4000er-2026/Wandkalender-4000er-Februar.jpg
@@ -31,7 +31,7 @@ produkte:
           - image: /images/produkte/wandkalender/4000er-2026/Wandkalender-4000er-Dezember.jpg
           - image: ''
     - kalender: true
-      title: Wandkalender «Magische Momente»
+      title: 'Wandkalender<br class="desktop-break"> «Magische Momente»'
       image: /images/produkte/wandkalender/magische-momente-2026/Wandkalender-Magische-Momente-Deckblatt-und-Maerz.jpg
       images:
           - image: /images/produkte/wandkalender/magische-momente-2026/Wandkalender-Magische-Momente-Januar.jpg
@@ -121,6 +121,15 @@ produkte:
     font-size: 32px !important;
     line-height: 1.2 !important;
     overflow-wrap: break-word;
+  }
+}
+  .desktop-break {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .desktop-break {
+    display: inline;
   }
 }
 </style>
